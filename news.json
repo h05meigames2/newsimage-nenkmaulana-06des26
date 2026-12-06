@@ -1,0 +1,84 @@
+{
+ "date_line": "SUNDAY, 6 DECEMBER 2026",
+ "edition_note": "One page - the world today",
+ "footer": "All stories first reported 6 December 2026 (UTC) - Sources named on each story - Page compiled 6 December 2026",
+ "in_brief": [
+  {
+   "text": "Canada beat Jamaica 3-1 in Houston to win the CONCACAF W Championship.",
+   "source": "CBC News",
+   "date": "6 Dec 2026"
+  },
+  {
+   "text": "The CIA director said Iran will have no oil revenue by the end of the month.",
+   "source": "NBC News",
+   "date": "6 Dec 2026"
+  },
+  {
+   "text": "SpaceX launched a Falcon 9 carrying US military reconnaissance satellites from Vandenberg.",
+   "source": "TASS",
+   "date": "6 Dec 2026"
+  }
+ ],
+ "lead": {
+  "body": [
+   "Former Army major Nidal Hasan, who killed 13 people at Fort Hood in 2009, was executed by a 14-soldier firing squad at the Texas base on Saturday. He was pronounced dead at 1.17pm local time.",
+   "It was the first US military execution in 65 years, and the first by firing squad since the Second World War. The Supreme Court had rejected his final appeal less than an hour earlier."
+  ],
+  "date": "6 December 2026",
+  "headline": "Fort Hood gunman executed by firing squad",
+  "kicker": "UNITED STATES - JUSTICE",
+  "scene": "flag",
+  "source": "NBC News / CNN"
+ },
+ "paper": "THE SUNDAY LEDGER",
+ "stories": [
+  {
+   "body": "The US military is investigating whether an F-16 lost near the Strait of Hormuz was downed by friendly fire, US officials told The New York Times.",
+   "date": "6 December 2026",
+   "headline": "F-16 loss probed as possible friendly fire",
+   "kicker": "MIDDLE EAST",
+   "scene": "sea",
+   "source": "TASS / The New York Times"
+  },
+  {
+   "body": "Ukrainian missiles and drones struck the Redkino Experimental Plant in Russia's Tver region overnight. Ukraine says the site makes cruise-missile fuel.",
+   "date": "6 December 2026",
+   "headline": "Kyiv strikes Russian chemical plant in Tver",
+   "kicker": "UKRAINE WAR",
+   "scene": "factory",
+   "source": "The Kyiv Independent"
+  },
+  {
+   "body": "Gaza is preparing for another storm after earlier storms affected 220,000 Palestinians and damaged 103,000 tents. Much of the territory lies in ruins.",
+   "date": "6 December 2026",
+   "headline": "Gaza braces for new storm as tents fail",
+   "kicker": "GAZA",
+   "scene": "storm",
+   "source": "TRT World"
+  },
+  {
+   "body": "Police detained five people after a fire in a tunnel on the Shenyang-Haikou Expressway in Fujian killed 26 people and injured 10. The blaze trapped 58 vehicles.",
+   "date": "6 December 2026",
+   "headline": "Five held after tunnel fire kills 26",
+   "kicker": "CHINA",
+   "scene": "tunnel",
+   "source": "CGTN"
+  },
+  {
+   "body": "France will issue half as many tourist visas to Russians in 2027 as in 2025. Russian diplomats will also need French approval to travel onward in Schengen.",
+   "date": "6 December 2026",
+   "headline": "France to halve Russian tourist visas",
+   "kicker": "EUROPE",
+   "scene": "paris",
+   "source": "Al Jazeera"
+  },
+  {
+   "body": "A man in his 20s died after a shark mauled him while he surfed at Handkerchief Beach near Narooma, New South Wales. Nearby beaches were closed.",
+   "date": "6 December 2026",
+   "headline": "Surfer killed in shark attack off NSW",
+   "kicker": "AUSTRALIA",
+   "scene": "beach",
+   "source": "Reuters / DW"
+  }
+ ]
+}
